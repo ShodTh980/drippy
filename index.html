@@ -15,14 +15,14 @@
 </head>
 <body>
 <main>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s-6 6.5-6 11a6 6 0 0 0 12 0c0-4.5-6-11-6-11z"/></symbol><symbol id="i-ov" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 12C12 8 9 6 5 6c0 4 3 6 7 6zM12 14c0-3 2-5 6-5 0 3-2 5-6 5z"/></symbol><symbol id="i-pal" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2-.5-1 0-2 1.5-2H17a4 4 0 0 0 4-4c0-5-4-10-9-10z"/><circle cx="8" cy="11" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="11" r="1"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s-6 6.5-6 11a6 6 0 0 0 12 0c0-4.5-6-11-6-11z"/></symbol><symbol id="i-ov" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 12C12 8 9 6 5 6c0 4 3 6 7 6zM12 14c0-3 2-5 6-5 0 3-2 5-6 5z"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.8v.2"/></symbol><symbol id="i-pal" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2-.5-1 0-2 1.5-2H17a4 4 0 0 0 4-4c0-5-4-10-9-10z"/><circle cx="8" cy="11" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="11" r="1"/></symbol></svg>
 <div class="hd"><h1>Drippy</h1><button id="cd" class="cd"><svg class="ic"><use href="#i-pal"/></svg>Color design</button></div>
 <section class="hero"><svg class="drop" id="drop" viewBox="0 0 100 120" width="110" height="132" role="img" aria-label="Today’s drop"><path id="dp" d="M50 6C50 6 12 52 12 78a38 38 0 0 0 76 0C88 52 50 6 50 6Z"/><ellipse cx="28" cy="82" rx="9" ry="5" fill="#ff8fb0" opacity=".55"/><ellipse cx="72" cy="82" rx="9" ry="5" fill="#ff8fb0" opacity=".55"/><circle cx="38" cy="73" r="5" fill="#57293f"/><circle cx="62" cy="73" r="5" fill="#57293f"/><path d="M42 85q8 8 16 0" fill="none" stroke="#57293f" stroke-width="3.5" stroke-linecap="round"/></svg>
 <p class="soft" id="dl" style="margin:0 0 6px"></p><div class="big" id="big" aria-live="polite">Waking up…</div><p class="soft" id="sub"></p>
 <h2 class="fh">Your forecast <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--rose)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><circle cx="12" cy="10" r="7"/><path d="M7 21h10M8.5 17.2 7.5 21M15.5 17.2l1 3.8M9 8a3.5 3.5 0 0 1 2-2"/></svg></h2>
 <div class="tiles"><div class="row fc"><span><svg class="ic"><use href="#i-drop"/></svg>Next period</span><b id="fp">–</b></div>
 <div class="row fc"><span><svg class="ic"><use href="#i-ov"/></svg>Ovulation day</span><b id="fo">–</b></div>
-<div class="row fc"><span><svg class="ic"><use href="#i-sprout"/></svg>Fertile window</span><b id="fw">–</b></div></div>
+<div class="row fc"><span><svg class="ic"><use href="#i-sprout"/></svg>Fertile window</span><b id="fw">–</b><button id="fi" class="inf" aria-label="What is a fertile window?"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg></button></div></div>
 <p class="soft" id="fn">Log a period to see your dates.</p>
 <p style="text-align:center;margin:12px 0 0"><button id="gl">Quick glance</button></p>
 </section>
@@ -36,6 +36,12 @@
 <div class="row"><h2 id="pt" style="margin:0">Color design</h2><button id="pc" aria-label="Close">×</button></div>
 <p class="soft">Pick a look for the whole app.</p>
 <div id="pl"></div>
+</dialog>
+<dialog id="fertile" aria-labelledby="ft">
+<div class="row"><h2 id="ft" style="margin:0">Fertile window</h2><button id="fc" aria-label="Close">×</button></div>
+<p>These are the days in your cycle when sex is most likely to lead to pregnancy.</p>
+<p>Sperm can live in the body for up to about 5 days, and an egg lasts about a day after ovulation. So the window covers the 5 days before ovulation, ovulation day and the day after.</p>
+<p class="soft">Drippy estimates this from your past cycles. Real ovulation can shift, and pregnancy is possible on other days too, so don’t use it as birth control.</p>
 </dialog>
 <dialog id="legend" aria-labelledby="lt">
 <div class="row"><h2 id="lt" style="margin:0">Colors &amp; symbols</h2><button id="lc" aria-label="Close">×</button></div>

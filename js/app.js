@@ -114,6 +114,8 @@ $('cd').onclick=()=>$('pals').showModal(); $('pc').onclick=()=>$('pals').close()
 $('pals').onclick=e=>{if(e.target==e.currentTarget)$('pals').close()};
 $('lm').onclick=()=>$('legend').showModal(); $('lc').onclick=()=>$('legend').close();
 $('legend').onclick=e=>{if(e.target==e.currentTarget)$('legend').close()};
+$('fi').onclick=()=>$('fertile').showModal(); $('fc').onclick=()=>$('fertile').close();
+$('fertile').onclick=e=>{if(e.target==e.currentTarget)$('fertile').close()};
 $('tm').onclick=()=>{mode='month';draw()}; $('ty').onclick=()=>{mode='year';draw()};
 function move(k){if(mode=='year'){view=(+view.slice(0,4)+k)+view.slice(4);draw();return}
   const [y,m]=view.split('-').map(Number);view=new Date(Date.UTC(y,m-1+k,1)).toISOString().slice(0,7);draw()}
